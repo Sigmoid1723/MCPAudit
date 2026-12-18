@@ -3,6 +3,7 @@
 <!-- mcp-name: io.github.Sigmoid1723/mcp-audit -->
 
 [![CI](https://github.com/Sigmoid1723/MCPAudit/actions/workflows/ci.yml/badge.svg)](https://github.com/Sigmoid1723/MCPAudit/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/mcp-probe-audit)](https://pypi.org/project/mcp-probe-audit/)
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-blue)
 ![Zero Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
@@ -20,14 +21,14 @@ MCPAudit spawns any stdio Model Context Protocol (MCP) server (or inspects a `to
 ## Quickstart
 
 ```bash
-# Instant zero-install run directly from GitHub
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
+# Audit any live stdio MCP server directly via uvx (or `pip install mcp-probe-audit`)
+uvx mcp-probe-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
 
 # Audit a static tools/list JSON manifest
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit check-tools --tools tools.json
+uvx mcp-probe-audit check-tools --tools tools.json
 
 # Run MCPAudit itself as an MCP server
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit mcp-serve
+uvx mcp-probe-audit mcp-serve
 ```
 
 ## Checked-In 3-Baseline Benchmark (`benchmarks/v0.1.0/`, `seed=42, total_cases=120`)
