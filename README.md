@@ -20,14 +20,14 @@ MCPAudit spawns any stdio Model Context Protocol (MCP) server (or inspects a `to
 ## Quickstart
 
 ```bash
-# Audit any live stdio MCP server
-uvx mcp-audit scan --active-probes -- python3 -m taskscope mcp-serve --manifest examples/manifest.json
+# Instant zero-install run directly from GitHub
+uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
 
 # Audit a static tools/list JSON manifest
-uvx mcp-audit check-tools --tools tools.json
+uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit check-tools --tools tools.json
 
 # Run MCPAudit itself as an MCP server
-uvx mcp-audit mcp-serve
+uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit mcp-serve
 ```
 
 ## Checked-In 3-Baseline Benchmark (`benchmarks/v0.1.0/`, `seed=42, total_cases=120`)
@@ -40,6 +40,8 @@ uvx mcp-audit mcp-serve
 
 ## Documentation & Discovery
 
+- Live Ecosystem Audit (8 MCP servers): [docs/ECOSYSTEM_AUDIT.md](docs/ECOSYSTEM_AUDIT.md)
+- Ready-to-post launch copy: [docs/LAUNCH_POSTS.md](docs/LAUNCH_POSTS.md)
 - Architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - Security model: [SECURITY.md](SECURITY.md)
 - Launch playbook: [docs/LAUNCH_PLAYBOOK.md](docs/LAUNCH_PLAYBOOK.md)
