@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Sigmoid1723/mcp-audit",
+  "title": "MCPAudit",
+  "description": "Zero-dependency deterministic protocol conformance, tool-poisoning, and security auditor MCP server.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/Sigmoid1723/MCPAudit",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-audit",
+      "version": "0.1.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp-serve",
+          "description": "Run MCPAudit as a strict stdio MCP JSON-RPC 2.0 server."
+        }
+      ]
+    }
+  ]
+}

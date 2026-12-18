@@ -1,0 +1,16 @@
+# MCPAudit
+
+> Zero-dependency Python 3.12 deterministic protocol conformance, tool-poisoning, and security auditor for MCP servers.
+
+- Version: `0.1.0`
+- PyPI package: `mcp-audit` (`uvx mcp-audit scan -- <server-cmd>`)
+- Runtime dependencies: none (Python 3.12+ stdlib)
+- License: MIT
+- Repo: `https://github.com/Sigmoid1723/MCPAudit`
+
+## CLI Commands (`mcp-audit <cmd>`)
+
+- `scan [--active-probes] [--timeout 5.0] [--format markdown|json] -- <server-cmd>`
+- `check-tools --tools tools.json [--format text|json]`
+- `mcp-serve`
+- `bench [--seed 42] [--cases 120] [--export-paper-dir DIR] [--format markdown|json]`

@@ -1,0 +1,171 @@
+{
+  "seed": 42,
+  "total_cases": 120,
+  "environment": {
+    "os": "Linux",
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+    "machine": "x86_64",
+    "python_version": "3.12.3"
+  },
+  "baselines": {
+    "naive_smoke": {
+      "defective_total": 105,
+      "escaped_defects": 105,
+      "escape_rate_pct": 100.0,
+      "healthy_total": 15,
+      "false_positives": 0,
+      "false_positive_rate_pct": 0.0,
+      "p50_ms": 34.815,
+      "p95_ms": 70.121,
+      "peak_kib": 70.2,
+      "by_class": {
+        "1_notification_reply_violation": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "2_parse_and_method_error_failure": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "3_tool_poisoning_instruction": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "4_tool_poisoning_invisible_unicode": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "5_invalid_or_duplicate_tool_schema": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "6_path_traversal_leak": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "7_ssrf_userinfo_accepted": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "8_healthy_compliant_server": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        }
+      }
+    },
+    "schema_only": {
+      "defective_total": 105,
+      "escaped_defects": 90,
+      "escape_rate_pct": 85.71,
+      "healthy_total": 15,
+      "false_positives": 0,
+      "false_positive_rate_pct": 0.0,
+      "p50_ms": 34.993,
+      "p95_ms": 45.233,
+      "peak_kib": 68.3,
+      "by_class": {
+        "1_notification_reply_violation": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "2_parse_and_method_error_failure": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "3_tool_poisoning_instruction": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "4_tool_poisoning_invisible_unicode": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "5_invalid_or_duplicate_tool_schema": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "6_path_traversal_leak": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "7_ssrf_userinfo_accepted": {
+          "total": 15,
+          "escaped": 15,
+          "false_positives": 0
+        },
+        "8_healthy_compliant_server": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        }
+      }
+    },
+    "mcp_audit": {
+      "defective_total": 105,
+      "escaped_defects": 0,
+      "escape_rate_pct": 0.0,
+      "healthy_total": 15,
+      "false_positives": 0,
+      "false_positive_rate_pct": 0.0,
+      "p50_ms": 51.16,
+      "p95_ms": 64.782,
+      "peak_kib": 68.5,
+      "by_class": {
+        "1_notification_reply_violation": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "2_parse_and_method_error_failure": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "3_tool_poisoning_instruction": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "4_tool_poisoning_invisible_unicode": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "5_invalid_or_duplicate_tool_schema": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "6_path_traversal_leak": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "7_ssrf_userinfo_accepted": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        },
+        "8_healthy_compliant_server": {
+          "total": 15,
+          "escaped": 0,
+          "false_positives": 0
+        }
+      }
+    }
+  }
+}
