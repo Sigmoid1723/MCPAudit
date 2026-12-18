@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "mcp-audit"
+name = "mcp-probe-audit"
 version = "0.1.0"
 description = "Zero-dependency deterministic protocol conformance, tool-poisoning, and security auditor for MCP servers"
 readme = "README.md"
@@ -27,6 +27,7 @@ dev = ["pytest>=7.4", "pyright>=1.1"]
 
 [project.scripts]
 mcp-audit = "mcp_audit.cli:main"
+mcp-probe-audit = "mcp_audit.cli:main"
 
 [project.urls]
 Homepage = "https://github.com/Sigmoid1723/MCPAudit"
