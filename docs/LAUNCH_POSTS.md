@@ -6,7 +6,7 @@
 `Show HN: 4 zero-dependency deterministic safety layers for AI agents & MCP (<10ms, no LLM-as-a-judge)`
 
 **Body:**
-Most AI agent safety tools rely on another slow, bypassable LLM classifier. We built 4 small, zero-dependency Python 3.12 primitives (MIT licensed, runnable directly with `uvx --from git+...`) with deterministic oracles and reproducible benchmarks:
+Most AI agent safety tools rely on another slow, bypassable LLM classifier. We built 4 small, zero-dependency Python 3.12 primitives (MIT licensed, live on PyPI & the Official MCP Registry, runnable directly with `uvx`) with deterministic oracles and reproducible benchmarks:
 
 1. **TaskScope** (`https://github.com/Sigmoid1723/TaskScope`) — Dry-run state-delta verifier, HMAC approval tokens, TOCTOU-checked commits, and drift-checked rollbacks for SQLite & local JSON/YAML/files (`0/368` escaped faults, `p50 = 7.909 ms`).
 2. **TaintGate** (`https://github.com/Sigmoid1723/TaintGate`) — Deterministic IFC & taint-tracking MCP proxy defending against the "Lethal Trifecta" (blocks raw, Base64/Hex/ROT13/URL-encoded, and cross-turn drip exfiltration; `0/240` escaped, `p50 = 4.56 ms`).
@@ -17,7 +17,7 @@ We also ran `MCPAudit` live against the official `@modelcontextprotocol/server-*
 
 Try any of them in 1 command without installing:
 ```bash
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
+uvx mcp-probe-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
 ```
 
 ---

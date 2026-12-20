@@ -24,8 +24,8 @@ Reproducible live stdio conformance and tool-hygiene scan across 4 official `@mo
 ## Reproduce Locally (Zero Install Required)
 
 ```bash
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-filesystem /tmp
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-sequential-thinking
-uvx --from git+https://github.com/Sigmoid1723/MCPAudit mcp-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-everything
+uvx mcp-probe-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-memory
+uvx mcp-probe-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-filesystem /tmp
+uvx mcp-probe-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-sequential-thinking
+uvx mcp-probe-audit scan --timeout 10 -- npx -y @modelcontextprotocol/server-everything
 ```
